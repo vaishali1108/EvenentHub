@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EventHub</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/adminstyle.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>EventHub Admin</h2>
+        <ul>
+            <li><i class="fas fa-home"></i> Dashboard</li>
+            <li><i class="fas fa-calendar"></i> Events</li>
+            <li><i class="fas fa-users"></i> Users</li>
+            <li><i class="fas fa-image"></i> Portfolio</li>
+            <li><i class="fas fa-comments"></i> Testimonials</li>
+            <li><i class="fas fa-cog"></i> Settings</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main">
+        <h1>Dashboard</h1>
+
+        <!-- Stats -->
+        <div class="cards">
+            <div class="card">
+                <h3>120</h3>
+                <p>Total Events</p>
+            </div>
+            <div class="card">
+                <h3>80</h3>
+                <p>Bookings</p>
+            </div>
+            <div class="card">
+                <h3>50</h3>
+                <p>Clients</p>
+            </div>
+            <div class="card">
+                <h3>₹2L</h3>
+                <p>Revenue</p>
+            </div>
+        </div>
+        <h2>Event Calendar</h2>
+        <div id="calendar"></div>
+
+        <!-- Table -->
+        <h2>Recent Bookings</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Event Type</th>
+                <th>Date</th>
+                <th>Actions</th>
+            </tr>
+
+            <tr>
+                <td>Rahul Sharma</td>
+                <td>Wedding</td>
+                <td>12 May 2026</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Priya Patel</td>
+                <td>Birthday</td>
+                <td>20 June 2026</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Amit Verma</td>
+                <td>Corporate</td>
+                <td>5 July 2026</td>
+                <td>
+                    <button class="btn edit">Edit</button>
+                    <button class="btn delete">Delete</button>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script>
+        let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+
+        const form = document.getElementById("bookingForm");
+        const table = document.querySelector("table");
+
+        function displayBookings() {
+            // remove old rows except header
+            table.innerHTML = `
+        <tr>
+            <th>Name</th>
+            <th>Event Type</th>
+            <th>Date</th>
+            <th>Actions</th>
+        </tr>
+    `;
+
+            bookings.forEach((b, index) => {
+                let row = table.insertRow();
+                row.innerHTML = `
+            <td>${b.name}</td>
+            <td>${b.event}</td>
+            <td>${b.date}</td>
+            <td>
+                <button onclick="deleteBooking(${index})">Delete</button>
+            </td>
+        `;
+            });
+        }
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let booking = {
+                name: document.getElementById("name").value,
+                event: document.getElementById("event").value,
+                date: document.getElementById("date").value
+            };
+
+            bookings.push(booking);
+            localStorage.setItem("bookings", JSON.stringify(bookings));
+
+            form.reset();
+            displayBookings();
+        });
+
+        function deleteBooking(index) {
+            bookings.splice(index, 1);
+            localStorage.setItem("bookings", JSON.stringify(bookings));
+            displayBookings();
+        }
+
+        // load on start
+        displayBookings();
+    </script>
+</body>
+
+</html>

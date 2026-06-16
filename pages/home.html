@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event management</title>
+
+    <!-- fontAwsome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- fave icone -->
+    <link rel="shortcut icon" href="./assets/user/image/logo.png" type="image/x-icon">
+    <!-- css stylesheet -->
+    <link rel="stylesheet" href="../css/userstyle.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo"><a href="#home">EventHub</a> </div>
+            <ul class="nav-link active">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" type="button">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- hero section -->
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Creating Unforgettabl Events</h1>
+            <p>From intimate garhering to grand celebration, vision to life with proffessionel event management service
+                that exceed expectations.</p>
+            <a href="#contact" class="cta-button">Get Free Quote</a>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>We offer end-to-end event services including planning, decoration, catering, entertainment, and
+                    photography to make your events seamless and unforgettable.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="services-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Private Parties</h3>
+                    <p>We specialize in creating unforgettable private parties tailored to your style and preferences.
+                        From intimate gatherings to grand celebrations, our team handles everything from decoration to
+                        entertainment, ensuring a stress-free and memorable experience for you and your guests.</p>
+                </div>
+                <div class="services-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Corparate Events</h3>
+                    <p>We deliver professional and well-organized corporate events that reflect your brand's identity.
+                        From conferences and seminars to team-building activities and product launches, we ensure smooth
+                        execution and a lasting impression on your clients and employees.
+                    </p>
+                </div>
+                <div class="services-card">
+                    <div class="service-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Birthday Parties</h3>
+                    <p>Make your birthday truly special with our creative planning and unique themes. Whether it's a
+                        kid's party, milestone celebration, or surprise event, we take care of every detail to bring
+                        joy, excitement, and unforgettable moments to your big day.
+                    </p>
+                </div>
+                <div class="services-card">
+                    <div class="service-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Entertainment Events</h3>
+                    <p>Bring energy and excitement to your events with our professional entertainment services. From
+                        live music and DJs to performers and themed acts, we ensure your guests stay engaged and
+                        entertained throughout the celebration.
+                    </p>
+                </div>
+                <div class="services-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Catering Services</h3>
+                    <p>Delight your guests with delicious and high-quality catering services. We offer a variety of
+                        cuisines and customizable menus to suit your event, ensuring a perfect dining experience for
+                        every occasion.
+                    </p>
+                </div>
+                <div class="services-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Event Photography</h3>
+                    <p>Capture every special moment with our expert photography services. Our professional photographers
+                        ensure that every smile, emotion, and highlight of your event is beautifully preserved for a
+                        lifetime.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- portfolio section -->
+
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Portfolio</h2>
+                <p>Take a look at some of our successfully managed events, where creativity meets perfection. From
+                    elegant weddings to corporate gatherings and lively parties, our portfolio showcases our passion for
+                    delivering unforgettable experiences. Each event reflects our attention to detail and commitment to
+                    excellence.
+                </p>
+            </div>
+
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="weddings">Weddings</button>
+                <button class="filter-btn" data-filter="corporate">Corporate</button>
+                <button class="filter-btn" data-filter="parties">Private Parties</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="weddings">
+                    <img src="./assets/user/image/wedding.jpeg" alt="Wedding">
+                    <div class="porfolio-overlay">
+                        <h3>Elegent Garden Weddings</h3>
+                        <p>A beautifully designed wedding with elegant decor, lighting, and seamless coordination.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="corporate">
+                    <img src="./assets/user/image/corporate.jpg" alt="corporate">
+                    <div class="porfolio-overlay">
+                        <h3>Corporate Event</h3>
+                        <p>A professionally managed corporate gathering with modern setup and smooth execution.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="parties">
+                    <img src="./assets/user/image/private-parties.jpeg" alt="parties">
+                    <div class="porfolio-overlay">
+                        <h3>Private Parties</h3>
+                        <p>An exclusive private event designed with personalized themes and premium arrangements.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="entertainment">
+                    <img src="./assets/user/image/music_parties.jpg" alt="entertainment">
+                    <div class="porfolio-overlay">
+                        <h3>Entertainment Event</h3>
+                        <p>Our entertainment services are designed to bring life to every event. From DJs and live bands
+                            to performers and themed acts, we create an engaging atmosphere that keeps your guests
+                            entertained and energized throughout the celebration.
+                        </p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="birthday">
+                    <img src="./assets/user/image/birthday.jpg" alt="birthday">
+                    <div class="porfolio-overlay">
+                        <h3>Birthday Party</h3>
+                        <p>A fun-filled themed birthday celebration with creative decorations and entertainment.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="food&photography">
+                    <img src="./assets/user/image/catering.jpg" alt="food&photography">
+                    <div class="porfolio-overlay">
+                        <h3>About Food & Photography</h3>
+                        <p>From capturing beautiful moments to serving delicious food, we ensure your event is perfect
+                            in every way.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients says</h2>
+                <p>Our clients trust us to deliver memorable and seamless events every time.<br>
+                    We focus on quality, creativity, and attention to every detail.<br>
+                    Their satisfaction and happiness are what drive us forward.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonials-card">
+                    <div class="testimonials-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonials-text">"Affordable pricing with top-quality service. They made sure every
+                        small detail was taken care of."</p>
+                    <p class="testimonials-author">~ Anjali Desai</p>
+                </div>
+                <div class="testimonials-card">
+                    <div class="testimonials-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonials-text">"Best decision ever! The event went smoothly, and all my guests were
+                        impressed with the arrangements."</p>
+                    <p class="testimonials-author">~ Rohan Mehta</p>
+                </div>
+                <div class="testimonials-card">
+                    <div class="testimonials-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                    </div>
+                    <p class="testimonials-text">"Great experience working with them. Very responsive, organized, and
+                        detail-oriented throughout the event."</p>
+                    <p class="testimonials-author">~ Neha Shah</p>
+                </div>
+                <div class="testimonials-card">
+                    <div class="testimonials-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonials-text">"From decoration to coordination, everything was flawless. Truly made
+                        my special day unforgettable."</p>
+                    <p class="testimonials-author">~ Amit Verma</p>
+                </div>
+                <div class="testimonials-card">
+                    <div class="testimonials-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonials-text">"Highly professional and creative team. They understood exactly what I
+                        wanted and delivered even better than expected."</p>
+                    <p class="testimonials-author">~ Priya Patel</p>
+                </div>
+                <div class="testimonials-card">
+                    <div class="testimonials-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonials-text">"Amazing service! The team handled everything perfectly from planning
+                        to execution. I could actually enjoy my event without any stress."</p>
+                    <p class="testimonials-author">~ Rahul Sharma</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>
+                    We'd love to hear from you! Whether you're planning a wedding, corporate event, birthday
+                    celebration, or any special occasion, our team is here to make your vision come to life. Reach out
+                    today and let's create unforgettable memories together.
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Event street, City Center<br>India , Ln 10001 </p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 97791 32456</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@EventHubs.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Timings</h4>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM <br>Sat - Sun: 10:00 AM - 12:00 PM </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="booking-form">
+                    <h3>Book a Consultation</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" name="name" id="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" name="email" id="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" name="phone" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Event Date</label>
+                            <input type="date" name="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="event-type">Event Type</label>
+                            <select name="event-type" id="event-type" required>
+                                <option value="" disabled selected>Select Event Type</option>
+                                <option value="Wedding">Wedding</option>
+                                <option value="corparate">Corparate</option>
+                                <option value="private parties">Private parties</option>
+                                <option value="birthday">Birthday</option>
+                                <option value="annivaersary">annivaersary</option>
+                                <option value="other">other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guest">Expected Number of Guest</label>
+                            <input type="number" name="guest" id="guest" min="1" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select name="budget" id="budget" required>
+                                <option value="" selected disabled>Select Event Budget</option>
+                                <option value="25000 - 50000">25000 - 50000</option>
+                                <option value="50000 - 75000">50000 - 75000</option>
+                                <option value="75000 - 100000">75000 - 100000</option>
+                                <option value="100000 - 125000">100000 - 125000</option>
+                                <option value="125000 - 15000">125000 - 15000</option>
+                                <option value="150000+">150000+</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="Message">Additional Details</label>
+                            <textarea name="message" id="message" rows="20"
+                                placeholder="Tell Us about your Event"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EventHub</h3>
+                    <p>Your dream event, our perfect execution.<br>From planning to celebration, we've got you covered.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Wedding Planning</li>
+                        <li>Birthday Parties</li>
+                        <li>Corparate Event</li>
+                        <li>Private Parties</li>
+                        <li>Entertainment Event</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div style="border-top: 1px solid; padding-top:10px; margin-top :5px; padding-bottom: 5px;">
+            <p>&copy; 2026 Evento. All rights reserved | Making your events unforgettable.</p>
+        </div>
+    </footer>
+
+    <script src="./js/userscript.js"></script>
+
+</body>
+
+</html>
